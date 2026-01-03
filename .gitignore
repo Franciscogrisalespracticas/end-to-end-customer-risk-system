@@ -1,0 +1,66 @@
+# =========================
+# 1) Datos y outputs (Big Data)
+# =========================
+Data/Raw/
+Data/raw/
+Data/processed/
+Data/Processed/
+
+# Si tienes otras carpetas de datos
+data/
+datasets/
+outputs/
+
+# Evita subir archivos grandes de datos
+*.parquet
+*.csv
+*.tsv
+
+# EXCEPCIÓN: si quieres subir SOLO ciertos CSV (como tu summary del reporte)
+!reports/*.csv
+
+# =========================
+# 2) Credenciales / secretos
+# =========================
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+
+# =========================
+# 3) Jupyter / VS Code / Python cache
+# =========================
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings (opcional: ignóralo si no quieres versionar config)
+.vscode/
+
+# =========================
+# 4) Entornos virtuales
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# 5) Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 6) Logs
+# =========================
+*.log
+logs/
